@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    text-align: center;
+}
+
+ .signup-links {
+  text-align: center;   /* center text */
+  margin: 20px auto;    /* auto margin kiri kanan */
+  display: block;       /* block element */
+  width: 100%;          /* optional */
+}
+
+
+.login-container {
+    background-color: #111;
+    color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: left;  /* ❗ni forcing left */
+}
+
+
+.header-bar {
+    background-color: #000;
+    display: flex;
+    align-items: center; 
+    justify-content: flex-start;
+    padding: 20px 40px;
+}
+
+.logo {
+    height: 90px;
+}
+
+.header-title {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 345px;
+    display: flex;
+    gap: 8px; 
+}
+
+
+.header-title .welcome {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    display: block;
+    font-family:'Times New Roman', Times, serif
+}
+
+.header-title .portal {
+    font-size: 32px;
+    font-weight: bold;
+    color: #d43f3f;
+    display: block;
+    font-family:'Times New Roman', Times, serif
+}
+
+.subtext {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    font-family:'Times New Roman', Times, serif
+}
+
+.red-word {
+    color: #d43f3f;
+    font-family:'Times New Roman', Times, serif
+}
+
+.login-container {
+    background-color: #111;
+    color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.login-container label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.role-options {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.login-container input[type="radio"] {
+    accent-color: #d43f3f;
+}
+
+.checkbox-container {
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.login-btn {
+    background-color: #d43f3f; 
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #b53232;  
+}
+
+
+.footer-bar {
+    background-color: #000;
+    height: 90px;
+    margin-top: 102px;
+}
+
+.red-word {
+    color: #d43f3f;
+    font-weight: bold;
+}
+
+.forgot-password a {
+    color: red;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.forgot-password a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+
+
